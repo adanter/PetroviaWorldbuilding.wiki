@@ -1,4 +1,5 @@
 Welcome to the PetroviaWorldbuilding wiki!
+
 This is a work in progress, so expect to find plenty of shorthand, stubs, and outline-style notes telling me what I want to fill in on a page later.
 
 //Sections on this page:
@@ -9,6 +10,8 @@ This is a work in progress, so expect to find plenty of shorthand, stubs, and ou
 // 1. Setting introduction and flavor text
 
 // 2. Subject list
+
+// 3. Character generation information
 
 # Setting Overview
 //Influence 1: Castlevania, particularly Netflix's adaptation. Gothic, medieval, kind of has a world of smelly humans with towns and cities and religion alongside a parallel society of magic and monsters.
@@ -28,4 +31,14 @@ Want more information for any part of the setting to flesh out your character co
 
 Note: none of these are links yet, that will come later.
 
-* 
+* Nonhuman Characters/Night Creatures
+
+* Human Factions
+
+* Technology
+
+* Magic
+
+* Religion, Philosophy, and Belief Systems
+
+* Major Regions
