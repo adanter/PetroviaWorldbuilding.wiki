@@ -43,3 +43,6 @@ Note: none of these are links yet, that will come later.
 * [[Religions and World Views]]
 
 * [[Regions|Major Regions]]
+
+== Character Creation ==
+[[Character Creation|Main Page]]
