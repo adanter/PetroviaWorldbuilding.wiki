@@ -28,18 +28,6 @@ Use this page for the ''feel'' of the setting: visuals, influences, the mile-hig
 == [[All Keyword Pages|Keyword Pages]] ==
 Skim through keywords organized by a topic to find inspiration and get a feel for what's out there without going on an article binge. If a keyword you're interested in doesn't have a page yet, ask your GM for details.
 
-* [[Creatures of the Night (Keyword page)|Creatures of the Night]]
-
-* [[Petrovian Society (Keyword page)|Petrovian Society]]
-
-* [[Science and Technology (Keyword page)|Technology]]
-
-* [[Magic (Keyword page)|Magic]]
-
-* [[Religions and World Views]]
-
-* [[Regions (Keyword page) |Major Regions]]
-
 == [[Character Creation]] ==
 See notes on creating characters for Petrovia.
 Mechanical notes are written for players of D&D 5e.
