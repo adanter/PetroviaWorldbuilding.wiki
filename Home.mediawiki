@@ -15,7 +15,7 @@ This is a work in progress, so expect to find plenty of broken links, stubs, and
 // 3. Character generation information
 -->
 == [[Setting Overview|Setting Flavor]] ==
-Use this page to explore the ''feel'' of the setting: visuals, influences, the mile-high view of what the setting is about.
+Explore the ''feel'' of the setting: visuals, influences, the mile-high view of what the setting is about.
 <!--
 //Influence 1: Castlevania, particularly Netflix's adaptation. Gothic, medieval, kind of has a world of smelly humans with towns and cities and religion alongside a parallel society of magic and monsters.
 //Influence 2: Pop culture adaptations of Frankenstein and biopunk in general. Using science to create monsters inside old castles, sometimes with crackly lightning. Science - or _mad_ science - is the ultimate basis of power in this world.
@@ -29,5 +29,5 @@ Use this page to explore the ''feel'' of the setting: visuals, influences, the m
 Skim through keywords organized by a topic to find inspiration and get a feel for what's out there without going on an article binge. If a keyword you're interested in doesn't have a page yet, ask your GM for details.
 
 == [[Character Creation]] ==
-See notes on creating characters for Petrovia.
+Read the guidelines on creating characters for Petrovia.
 Mechanical notes are written for players of D&D 5e.
