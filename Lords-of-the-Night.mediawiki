@@ -8,6 +8,7 @@
 * Others
 <!-- Others unknown to players:
     * The Cupbearer (Deceased; formerly a commander of batkin and a reservoir of necromantic matter)
+    * The Progenitor (theoretical ancestor/creator of all night creatures)
     * The Prognosticator (expert in divination and/or prediction?)
     * The Tincturist (creates mutagens and potions for a clan of monster hunters)
     * The Tutor (neither a creator nor a patron)
