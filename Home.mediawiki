@@ -15,7 +15,7 @@ This is a work in progress, so expect to find plenty of broken links, stubs, and
 // 3. Character generation information
 -->
 == [[Setting Overview|Setting Flavor]] ==
-Use this page for the ''feel'' of the setting: visuals, influences, the mile-high view of what the setting is about.
+Use this page to explore the ''feel'' of the setting: visuals, influences, the mile-high view of what the setting is about.
 <!--
 //Influence 1: Castlevania, particularly Netflix's adaptation. Gothic, medieval, kind of has a world of smelly humans with towns and cities and religion alongside a parallel society of magic and monsters.
 //Influence 2: Pop culture adaptations of Frankenstein and biopunk in general. Using science to create monsters inside old castles, sometimes with crackly lightning. Science - or _mad_ science - is the ultimate basis of power in this world.
