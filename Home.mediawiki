@@ -14,6 +14,7 @@ This is a work in progress, so expect to find plenty of shorthand, stubs, and ou
 // 3. Character generation information
 
 == Setting Overview ==
+
 //Influence 1: Castlevania, particularly Netflix's adaptation. Gothic, medieval, kind of has a world of smelly humans with towns and cities and religion alongside a parallel society of magic and monsters.
 
 //Influence 2: Pop culture adaptations of Frankenstein and biopunk in general. Using science to create monsters inside old castles, sometimes with crackly lightning. Science - or _mad_ science - is the ultimate basis of power in this world.
@@ -31,14 +32,14 @@ Want more information for any part of the setting to flesh out your character co
 
 Note: none of these are links yet, that will come later.
 
-* [[Nonhuman Characters/Night Creatures|Creatures of the Night]]
+* [[Creatures of the Night]]
 
-* [[Human World|Human World]]
+* [[Petrovian Society]]
 
-* [[Technology|Technology]]
+* [[Technology]]
 
-* [[Magic|Magic]]
+* [[Magic]]
 
-* [[Religion, Philosophy, and Belief Systems|Belief Systems]]
+* [[Religions and World Views]]
 
-* [[Major Regions|Regions]]
+* [[Regions|Major Regions]]
