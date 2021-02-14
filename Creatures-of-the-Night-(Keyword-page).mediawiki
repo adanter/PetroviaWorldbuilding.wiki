@@ -1,11 +1,13 @@
-* Playing a night creature
-* Nobility of the Night
+* [[Character Creation|Playing a night creature]]
+* [[Lords of the Night]]
+<!--Lords? Lords and Ladies? Peers? Peerage? Barons? Elders? Shapers? Callers? I like the connotations of lineage that comes with words related to nobility, but "lord" and "lady" don't really fit because gendering these creatures is sometimes dubious. Guess I could call them "Lords of the Night" collectively. "Princes" is a little too high-level and gendered. "Peers" and "Peerage" are gender-neutral but they're not familiar words for Americans and "Peer of the Night" sounds a little too technical and nerdy to have a nice punch. I want a phrase that can roll off the tongues of the common folk of Petrovia and leave the right taste of awe and gravity behind it. -->
 * Night creatures as patrons
 * Dark Science
 * Dabbling
 * Common origin theory
 * Undeath
 * Lycanthropy
+* Batkin
 * Homunculi
 * Vampirism
 * Plants
