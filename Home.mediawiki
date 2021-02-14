@@ -2,7 +2,7 @@ Welcome to the PetroviaWorldbuilding wiki!
 
 This is a work in progress, so expect to find plenty of shorthand, stubs, and outline-style notes telling me what I want to fill in on a page later.
 
-//Sections on this page:
+=== Sections on this page ===
 // 0. Wiki introduction?
 
 // 0.5 What this is - i.e., a repo/wiki of information on a fictional setting meant for use in role-playing games such as D&D.
@@ -13,7 +13,7 @@ This is a work in progress, so expect to find plenty of shorthand, stubs, and ou
 
 // 3. Character generation information
 
-# Setting Overview
+== Setting Overview ==
 //Influence 1: Castlevania, particularly Netflix's adaptation. Gothic, medieval, kind of has a world of smelly humans with towns and cities and religion alongside a parallel society of magic and monsters.
 
 //Influence 2: Pop culture adaptations of Frankenstein and biopunk in general. Using science to create monsters inside old castles, sometimes with crackly lightning. Science - or _mad_ science - is the ultimate basis of power in this world.
@@ -26,19 +26,19 @@ This is a work in progress, so expect to find plenty of shorthand, stubs, and ou
 
 //Influence 6: Halloween monsters. Zombies, werewolves, vampires, stitched-together corpses, the works.
 
-# Subject Browsing
+== Subject Browsing ==
 Want more information for any part of the setting to flesh out your character concept? Use this general list of subject links to browse and see what inspires you.
 
 Note: none of these are links yet, that will come later.
 
-* Nonhuman Characters/Night Creatures
+* [[Nonhuman Characters/Night Creatures|Creatures of the Night]]
 
-* Human Factions
+* [[Human World|Human World]]
 
-* Technology
+* [[Technology|Technology]]
 
-* Magic
+* [[Magic|Magic]]
 
-* Religion, Philosophy, and Belief Systems
+* [[Religion, Philosophy, and Belief Systems|Belief Systems]]
 
-* Major Regions
+* [[Major Regions|Regions]]
