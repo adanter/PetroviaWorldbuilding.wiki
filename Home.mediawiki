@@ -1,6 +1,8 @@
 Welcome to the PetroviaWorldbuilding wiki!
 
-This is a work in progress, so expect to find plenty of broken links, stubs, and pages with notes on where content should eventually go.
+Currently, the wiki is intended as a "getting started" guide for players in a tabletop RPG adventure using the setting of Petrovia. It includes some descriptive flavor text, comparisons to other works of fiction, and a high-level "keyword" view of the world intended to inspire character ideas and prompt more questions. Finally, the wiki will also eventually offer some information related to character creation, specifically aimed at players of D&D 5th edition.
+
+This wiki is a work in progress, so expect to find plenty of broken links, stubs, and pages with notes on where content should eventually go.
 
 <!--
 === Sections on this page ===
