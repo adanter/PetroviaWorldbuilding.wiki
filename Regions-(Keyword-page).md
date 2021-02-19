@@ -1,3 +1,4 @@
+# Regions
 Note: All names listed here are placeholders.
 * Old Forest
 * Heartland
@@ -10,3 +11,5 @@ Note: All names listed here are placeholders.
 * Desolation
 * Annexed Region
 * At least a couple not-quite-neighboring states
+# Related Keywords
+* [[Geography]]
