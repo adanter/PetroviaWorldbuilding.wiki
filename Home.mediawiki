@@ -1,24 +1,13 @@
 == Welcome ==
-Welcome to the PetroviaWorldbuilding wiki!
-
-This is NOT an "everything you need to know" package.
-
-Instead, this wiki attempts to convey the feeling and basics of the setting through three sections:
-
-* A descriptive page with example scenes and references to the media that influenced this setting.
-
-* A few subject pages of keywords with no/minimal explanation, meant to inspire character creation and GM discussion.
-
-* A guide to character creation targeted for players of D&D 5th Edition. (incomplete)
+This wiki meant to inspire character creation, but do not offer complete detail on the setting.
 
 This wiki is a work in progress, so expect to find plenty of broken links, stubs, and pages with notes on where content should eventually go.
 
 == [[Setting Overview|Setting Flavor]] ==
-Explore the ''feel'' of the setting: visuals, influences, the mile-high view of what the setting is about.
+A descriptive page with example scenes and references to the media that influenced this setting.
 
 == [[All Keyword Pages|Keyword Pages]] ==
-Skim through keywords organized by a topic to find inspiration and get a feel for what's out there without going on an article binge. If a keyword you're interested in doesn't have a page yet, ask your GM for details.
+A few subject pages of keywords with no/minimal explanation, meant to inspire character creation and GM discussion.
 
 == [[Character Creation]] ==
-Read the guidelines on creating characters for Petrovia.
-Mechanical notes are written for players of D&D 5e.
+A guide to character creation targeted for players of D&D 5th Edition. (incomplete)
