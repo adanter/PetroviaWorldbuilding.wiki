@@ -3,7 +3,10 @@ Note: All names listed here are placeholders.
 * Heartland
 * Capital
 * Iron Mountains
-* Poisoned Swamp
+* Brine Shore
+* Pale Moorlands
+* Solvent Swamp
 * Dead Mountains
 * Desolation
 * Annexed Region
+* At least a couple not-quite-neighboring states
