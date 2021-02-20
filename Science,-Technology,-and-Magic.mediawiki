@@ -14,6 +14,8 @@ Keywords:
 * [[The College]]
 * Light Science
 * Industrial renaissance
+* Thaumatic batteries
+* College spellcraft
 * Mechs
 * [[Mech knights]]
 * [[Firearms]]
@@ -44,7 +46,12 @@ Keywords:
 * Dabbling in night creature science
 
 === Old Magic ===
-//Simply put, traditional D&D arcane and divine spellcasting. Increasingly rare, but still passed down in a few semi-secretive family lines.
+//Simply put, traditional D&D arcane and divine spellcasting. Increasingly rare, but still passed down in a few semi-secretive family lines. Both arcane and divine magic easily overlaps with night creature patrons or the more-humanoid night creature bloodlines.
+
+//Generally pretty rare, in either case.
 
 Keywords:
-* 
+* Traditional arcana
+* [[Religions and World Views|Divine magic sources]]
+* Spell types considered unethical and/or illegal
+* Lost/less-functional spells (e.g. Raise Dead, Plane Shift)
