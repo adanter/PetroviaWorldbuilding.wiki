@@ -1,4 +1,5 @@
 '''TODO:''' change to a general "creatures of the night" page
+
 '''TODO:''' break into sections and format nicely
 
 * Section 1: Rough description of creatures of the night: unnatural beings created or altered. Said to share a common origin. Generally monstrous. World of night creatures is dominated by a small set of powerful night creature bioartificers colloquially known as "night lords".
