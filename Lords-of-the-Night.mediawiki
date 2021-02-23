@@ -2,33 +2,35 @@
 
 '''TODO:''' break into sections and format nicely
 
-* Section 1: Rough description of creatures of the night: unnatural beings created or altered. Said to share a common origin. Generally monstrous. World of night creatures is dominated by a small set of powerful night creature bioartificers colloquially known as "night lords".
+== [Intro Section] ==
+Rough description of creatures of the night: unnatural beings created or altered. Said to share a common origin. Generally monstrous. World of night creatures is dominated by a small set of powerful night creature bioartificers colloquially known as "night lords".
 
-* Section 2: Common categories of night creatures
-** Altered beasts (beasts and monstrosities). Common night creatures capable of reproducing that coexist alongside other animals in Petrovia's ecosystem. Examples:
-*** Lycan wolves - wolves infected with a mild strain of lycanthropy that can increase their strength, durability, and regeneration after dark.
-*** Keese - nuisance-level bat-like creatures that stun targets with their screech and then land to drink a few hit points of blood before flapping off.
-** Batkin (generally fiends). Creatures that tend to have bat wings, can drink blood, and usually serve as minions for certain night lords. Range from barely-sentient to nearly-human levels of intelligence. Most look like the monsters from Season 1 of Castlevania.
-** Corpse Weeds (plants). Similar to D&D's standard plant monsters except that they require fresh blood or corpses to grow. Some have a parasitic component to their life cycle, but in rare cases almost-symbiotic relationships form with a host.
-** Homunculi (constructs, sometimes fiends). Mock humanoids usually grown from scratch. Sometimes fully organic, sometimes incorporate parts that resemble puppets or marionettes. Favored by the Dollmaker.
-** Lycanthropes (shapechangers plus other creature types). Usually living creatures infected by one strain of a lycanthropy or another. Werewolves and other were-creatures.
-** Stitched (undead or constructs). Frankensteinian night creatures made by the Stitcher using corpse parts supplemented by internal machinery and electrical wiring. Relatively uncommon.
-** Undead (undead). Corpses reanimated when infected with the right strain of night creature essence, such as revenants and ghouls. Some may even keep their memories of their human (or animal) lives. Inspire a lot of vampire stories.
+== Common Categories of Night Creatures ==
+* Altered beasts (beasts and monstrosities). Common night creatures capable of reproducing that coexist alongside other animals in Petrovia's ecosystem. Examples:
+** Lycan wolves - wolves infected with a mild strain of lycanthropy that can increase their strength, durability, and regeneration after dark.
+** Keese - nuisance-level bat-like creatures that stun targets with their screech and then land to drink a few hit points of blood before flapping off.
+* Batkin (generally fiends). Creatures that tend to have bat wings, can drink blood, and usually serve as minions for certain night lords. Range from barely-sentient to nearly-human levels of intelligence. Most look like the monsters from Season 1 of Castlevania.
+* Corpse Weeds (plants). Similar to D&D's standard plant monsters except that they require fresh blood or corpses to grow. Some have a parasitic component to their life cycle, but in rare cases almost-symbiotic relationships form with a host.
+* Homunculi (constructs, sometimes fiends). Mock humanoids usually grown from scratch. Sometimes fully organic, sometimes incorporate parts that resemble puppets or marionettes. Favored by the Dollmaker.
+* Lycanthropes (shapechangers plus other creature types). Usually living creatures infected by one strain of a lycanthropy or another. Werewolves and other were-creatures.
+* Stitched (undead or constructs). Frankensteinian night creatures made by the Stitcher using corpse parts supplemented by internal machinery and electrical wiring. Relatively uncommon.
+* Undead (undead). Corpses reanimated when infected with the right strain of night creature essence, such as revenants and ghouls. Some may even keep their memories of their human (or animal) lives. Inspire a lot of vampire stories.
 
-* Section 3: Night lords
-** General description:
-*** "Lords" is misleading: can be any gender (or agender) and aren't always even remotely humanoid in mind or body.
-*** Characterized by their ability to create other night creatures.
-*** Each night lord has unique specializations, interests, and style
-*** Humanoid night lords tend to have aristocratic behaviors and social rules, though their culture doesn't match Petrovian aristocratic culture
-** Night Lords:
-*** The Clever Wolf (folkloric being rumored to be a trickster, man-eater, or patron to different people in Petrovia's deep woodlands)
-*** The Dollmaker (night creature rumored to have an eye for beauty)
-*** The Lender (offers supplicants a year of life after death... or possibly longer in exchange for services rendered)
-*** The Stitcher (assembles new life from stitched-together body parts and electrical components)
-*** The Regent (apparently the highest of the humanoid night lords)
-*** The Weeper (mysterious being trapped in amber deep in a region called Weeper's Wood)
-*** Others
+== Lords of the Night ==
+General description:
+* "Lords" is misleading: can be any gender (or agender) and aren't always even remotely humanoid in mind or body.
+* Characterized by their ability to create other night creatures.
+* Each night lord has unique specializations, interests, and style
+* Humanoid night lords tend to have aristocratic behaviors and social rules, though their culture doesn't match Petrovian aristocratic culture
+
+Night Lords:
+* The Clever Wolf (folkloric being rumored to be a trickster, man-eater, or patron to different people in Petrovia's deep woodlands)
+* The Dollmaker (night creature rumored to have an eye for beauty)
+* The Lender (offers supplicants a year of life after death... or possibly longer in exchange for services rendered)
+* The Stitcher (assembles new life from stitched-together body parts and electrical components)
+* The Regent (apparently the highest of the humanoid night lords)
+* The Weeper (mysterious being trapped in amber deep in a region called Weeper's Wood)
+* Others
 <!-- Others unknown to players:
     *** The Cupbearer (Deceased; formerly a commander of batkin and a reservoir of necromantic matter)
     *** The Progenitor (theoretical ancestor/creator of all night creatures)
@@ -37,19 +39,19 @@
     *** The Tutor (neither a creator nor a patron)
 -->
 
-* Section ?: Facts about night creatures
-** Almost exclusively nocturnal
-** Almost exclusively predatory or parasitic to some extent
-** Where night creatures come from:
-*** Workshops. Many are incapable of reproducing and are instead created from raw materials by a night lord or on a night lord's instructions.
-*** Turning/Infection. A living or recently-dead creature is "turned" to some type of night creature by one process or another, undergoing physical and likely mental changes in the process.
-*** Conventional reproduction. Relatively rare, but occasionally possible.
-** Common abilities:
-*** Darkvision or another sense that helps with darkness
-*** Natural weapons of some kind
-** Common susceptibilities:
-*** Sunlight may impede vision or inhibit certain powers.
-*** Silver is frequently effective at overcoming resistances.
+== Random facts about night creatures ==
+* Almost exclusively nocturnal
+* Almost exclusively predatory or parasitic to some extent
+* Where night creatures come from:
+** Workshops. Many are incapable of reproducing and are instead created from raw materials by a night lord or on a night lord's instructions.
+** Turning/Infection. A living or recently-dead creature is "turned" to some type of night creature by one process or another, undergoing physical and likely mental changes in the process.
+** Conventional reproduction. Relatively rare, but occasionally possible.
+* Common abilities:
+** Darkvision or another sense that helps with darkness
+** Natural weapons of some kind
+* Common susceptibilities:
+** Sunlight may impede vision or inhibit certain powers.
+** Silver is frequently effective at overcoming resistances.
 
 
 
