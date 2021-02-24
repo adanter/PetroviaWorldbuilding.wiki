@@ -11,15 +11,29 @@ Night creatures vary in shape, size, intelligence, power, and disposition. They 
 The creatures Petrovians refer to as "Lords of the Night" are practically in a class of their own among night creatures. They are thought to have their origins in Dark Science just like the rest of their kind, but Night Lords are remarkable because they keep the science alive. Each Night Lord is an artificer in their own right, creating new life to suit its needs.
 
 === By "Creature Type" ===
-* Altered beasts (beasts and monstrosities). Common night creatures capable of reproducing that coexist alongside other animals in Petrovia's ecosystem. Examples:
-** Lycan wolves - wolves infected with a mild strain of lycanthropy that can increase their strength, durability, and regeneration after dark. Some are said to be servants of the [[Lords of the Night#Known Night Lords|Clever Wolf]] or other night lords.
-** Keese - nuisance-level bat-like creatures that stun targets with their screech and then land to drink a few hit points of blood before flapping off.
-* Batkin (generally fiends). Creatures that tend to have bat wings, can drink blood, and usually serve as minions for certain night lords. Range from barely-sentient to nearly-human levels of intelligence. Most look like the monsters from Season 1 of Castlevania.
-* Corpse Weeds (plants). Similar to D&D's standard plant monsters except that they require fresh blood or corpses to grow. Some have a parasitic component to their life cycle, but in rare cases almost-symbiotic relationships form with a host.
-* Homunculi (constructs, sometimes fiends). Mock humanoids usually grown from scratch. Sometimes fully organic, sometimes incorporate parts that resemble puppets or marionettes. Favored by the [[Lords of the Night#Known Night Lords|Dollmaker]].
-* Lycanthropes (shapechangers plus other creature types). Usually living creatures infected by one strain of a lycanthropy or another. Werewolves and other were-creatures. May also be associated with the [[Lords of the Night#Known Night Lords|Clever Wolf]].
-* Stitched (undead or constructs). Frankensteinian night creatures made by the [[Lords of the Night#Known Night Lords|Stitcher]] using corpse parts supplemented by internal machinery and electrical wiring. Relatively uncommon.
-* Undead (undead). Corpses reanimated when infected with the right strain of night creature essence, such as revenants and ghouls. Some may even keep their memories of their human (or animal) lives. Inspire a lot of vampire stories.
+
+==== Altered beasts (beasts and monstrosities) ====
+Common night creatures capable of reproducing that coexist alongside other animals in Petrovia's ecosystem. Examples:
+* Lycan wolves - wolves infected with a mild strain of lycanthropy that can increase their strength, durability, and regeneration after dark. Some are said to be servants of the [[Lords of the Night#Known Night Lords|Clever Wolf]] or other night lords.
+* Keese - nuisance-level bat-like creatures that stun targets with their screech and then land to drink a few hit points of blood before flapping off.
+
+==== Batkin (generally fiends) ==== 
+Creatures that tend to have bat wings, can drink blood, and usually serve as minions for certain night lords. Range from barely-sentient to nearly-human levels of intelligence. Most look like the monsters from Season 1 of Castlevania.
+
+==== Corpse Weeds (plants) ==== 
+Similar to D&D's standard plant monsters except that they require fresh blood or corpses to grow. Some have a parasitic component to their life cycle, but in rare cases almost-symbiotic relationships form with a host.
+
+==== Homunculi (constructs, sometimes fiends) ====
+Mock humanoids usually grown from scratch. Sometimes fully organic, sometimes incorporate parts that resemble puppets or marionettes. Favored by the [[Lords of the Night#Known Night Lords|Dollmaker]].
+
+==== Lycanthropes (shapechanger sub-type) ====
+Usually living creatures infected by one strain of a lycanthropy or another. Werewolves and other were-creatures. May also be associated with the [[Lords of the Night#Known Night Lords|Clever Wolf]].
+
+==== Stitched (undead or constructs) ====
+Frankensteinian night creatures made by the [[Lords of the Night#Known Night Lords|Stitcher]] using corpse parts supplemented by internal machinery and electrical wiring. Relatively uncommon.
+
+==== Undead (undead) ====
+Corpses reanimated when infected with the right strain of night creature essence, such as revenants and ghouls. Some may even keep their memories of their human (or animal) lives. Inspire a lot of vampire stories.
 
 === By Intelligence ===
 When compared by intelligence, night creature populations form a pyramid: the least-intelligent are also the most common, and as intelligence increases the share of the overall population decreases.
