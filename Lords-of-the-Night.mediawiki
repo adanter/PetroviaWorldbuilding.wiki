@@ -1,9 +1,25 @@
-'''TODO:''' change to a general "creatures of the night" page
+'''TODO:''' refactor back into just a "Lords of the Night" page - currently it's doing double duty with night critter info
 
 '''TODO:''' break into sections and format nicely
 
 == [Intro Section] ==
 Rough description of creatures of the night: unnatural beings created or altered. Said to share a common origin. Generally monstrous. World of night creatures is dominated by a small set of powerful night creature bioartificers colloquially known as "night lords".
+
+== Overlapping Worlds ==
+There are sapient and even occasionally friendly night creatures. However, there are no formal diplomatic relationships or acknowledgements of any kind between the humans
+
+== Sentience Pyramid ==
+Base - Animalistic/non-sapient - most common
+
+2nd level - instinct-based semi-sapient - shy or predatory
+
+3rd level -
+
+- Creations like Josie
+- Turned/turning humans like Gavril
+- Naturally-mostly-sapient critters like Cartret
+- Humans that meddle
+
 
 == Common Categories of Night Creatures ==
 * Altered beasts (beasts and monstrosities). Common night creatures capable of reproducing that coexist alongside other animals in Petrovia's ecosystem. Examples:
