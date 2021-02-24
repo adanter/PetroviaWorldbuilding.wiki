@@ -1,29 +1,25 @@
-'''TODO:''' refactor back into just a "Lords of the Night" page - currently it's doing double duty with night critter info
+The "Lords of the Night" are sapient [[Creatures of the Night|night creatures]] with the power to create and command other night creatures. Each one is said to be unique with respect to its form, personality, research interests, motivations, and style.
 
-'''TODO:''' break into sections and format nicely
-== Lords of the Night ==
-General description:
-* "Lords" is misleading: can be any gender (or agender) and aren't always even remotely humanoid in mind or body.
-* Characterized by their ability to create other night creatures.
-* Each night lord has unique specializations, interests, and style
-* Humanoid night lords tend to have aristocratic behaviors and social rules, though their culture doesn't match Petrovian aristocratic culture
+Though most night lords "hold court" over at least a small group of their own creations and many seem to prefer abandoned castles as laboratory sites, the term "Lord of the Night" is a Petrovian simplification and personification. More accurately, these creatures can be any gender (including agender), and some aren't even remotely humanoid in mind or body.
 
-Night Lords:
+== Known Night Lords ==
+The full list of night lords is unknown to the common Petrovian, and even the most avid lore-seeker is only likely to have heard of the following few.
 * The Clever Wolf (folkloric being rumored to be a trickster, man-eater, or patron to different people in Petrovia's deep woodlands)
 * The Dollmaker (night creature rumored to have an eye for beauty)
 * The Lender (offers supplicants a year of life after death... or possibly longer in exchange for services rendered)
 * The Stitcher (assembles new life from stitched-together body parts and electrical components)
 * The Regent (apparently the highest of the humanoid night lords)
 * The Weeper (mysterious being trapped in amber deep in a region called Weeper's Wood)
-* Others
+
 <!-- Others unknown to players:
     *** The Cupbearer (Deceased; formerly a commander of batkin and a reservoir of necromantic matter)
+    *** The Ill Wind (maritime rumor of a vast necromantic fog that may or may not be alive)
     *** The Progenitor (theoretical ancestor/creator of all night creatures)
     *** The Prognosticator (expert in divination and/or prediction?)
+    *** The Symphony (phrase has been referenced by night creatures; unknown whether or not it is a night lord)
     *** The Tincturist (creates mutagens and potions for a clan of monster hunters)
     *** The Tutor (neither a creator nor a patron)
 -->
 
-
-
+'''TODO:''' notes on factions or relationships?
 
