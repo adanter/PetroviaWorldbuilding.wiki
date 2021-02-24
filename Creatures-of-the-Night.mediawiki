@@ -1,12 +1,38 @@
 ''"Listen to them, the children of the night. What music they make!" - Bram Stoker, because why wouldn't we force a ''Dracula'' quote in?''
 
-== Manufactured Monsters ==
-
-Night creatures vary in shape, size, intelligence, power, and disposition. They range the spectrum from small nocturnal creatures that resemble common animals in both mind and form up to dangerously intelligent individuals capable of passing for human if they chose... and their ranks boast many more outlandish members, as well. However, almost all night creatures share a general set of traits:
+Night creatures vary in shape, size, intelligence, power, and disposition. They range the spectrum from small nocturnal creatures that resemble common animals in both mind and form up to dangerously intelligent individuals capable of passing for human if they chose... and their ranks boast still-more-outlandish members as well. However, almost all night creatures share a general set of traits:
 
 * An affinity for night or darkness,
 * Some sort of predatory or parasitic component to their behavior or lifecycle, and, most importantly,
 * A common origin steeped with their own brand of biological Dark Science.
+
+== Types of Night Creatures ==
+=== [[Lords of the Night]] ===
+The creatures Petrovians refer to as "Lords of the Night" are practically in a class of their own among night creatures. They are thought to have their origins in Dark Science just like the rest of their kind, but Night Lords are remarkable because they keep the science alive. Each Night Lord is an artificer in their own right, creating new life to suit its needs.
+
+=== By "Creature Type" ===
+* Altered beasts (beasts and monstrosities). Common night creatures capable of reproducing that coexist alongside other animals in Petrovia's ecosystem. Examples:
+** Lycan wolves - wolves infected with a mild strain of lycanthropy that can increase their strength, durability, and regeneration after dark.
+** Keese - nuisance-level bat-like creatures that stun targets with their screech and then land to drink a few hit points of blood before flapping off.
+* Batkin (generally fiends). Creatures that tend to have bat wings, can drink blood, and usually serve as minions for certain night lords. Range from barely-sentient to nearly-human levels of intelligence. Most look like the monsters from Season 1 of Castlevania.
+* Corpse Weeds (plants). Similar to D&D's standard plant monsters except that they require fresh blood or corpses to grow. Some have a parasitic component to their life cycle, but in rare cases almost-symbiotic relationships form with a host.
+* Homunculi (constructs, sometimes fiends). Mock humanoids usually grown from scratch. Sometimes fully organic, sometimes incorporate parts that resemble puppets or marionettes. Favored by the Dollmaker.
+* Lycanthropes (shapechangers plus other creature types). Usually living creatures infected by one strain of a lycanthropy or another. Werewolves and other were-creatures.
+* Stitched (undead or constructs). Frankensteinian night creatures made by the Stitcher using corpse parts supplemented by internal machinery and electrical wiring. Relatively uncommon.
+* Undead (undead). Corpses reanimated when infected with the right strain of night creature essence, such as revenants and ghouls. Some may even keep their memories of their human (or animal) lives. Inspire a lot of vampire stories.
+
+=== By Intelligence ===
+When compared by intelligence, night creature populations form a pyramid: the least-intelligent are also the most common, and as intelligence increases the share of the overall population decreases.
+* Most night creatures are non-sapient, resembling plants or animals in behavior.
+* Some night creatures are semi-sapient, capable of understanding basic language and maybe even using simple tools with help.
+* The minority of night creatures are fully sapient, capable of complex tool use, fluent language, and other human-like behaviors.
+* The top few night creatures are rumored to be inhumanely intelligent.
+
+=== By Method of Reproduction ===
+New night creatures usually come into being through one of three ways:
+* Through a laboratory. Most night lords prefer to craft their minions this way, since it gives them control in more ways than one.
+* Through conversion. In this process, a humanoid or another creature is "turned" after being "infected" in some way. This process can take place before or after death, and may or may not cause major changes to the host's mind and/or appearance.
+* Through "conventional" reproduction. This process is deceptively rare among night creatures, usually only occurring in the night creatures that resemble mundane animal populations.
 
 == Interactions between Night Creatures and Humanoids ==
 
@@ -37,33 +63,5 @@ Other humans might seek out night creatures for more business-like arrangements,
 === Captured Night Creatures ===
 Finally, night creatures captured by Petrovian authorities face destruction... unless a trusted member of society steps up to take custody. Unfortunately for the night creature in question, this essentially gives them the status of property and ensures that they'll be under close supervision, if not lock and key, for the foreseeable future.
 
-== Types of Night Creatures ==
-=== By Intelligence ===
-
-=== By "Creature Type" ===
-
-=== By Method of Reproduction ===
-
-
-
-== The Night and the Day ==
-
-
-
-
-== Keywords ==
-* [[Character Creation|Playing a night creature]]
-* [[Lords of the Night]]
-* Night creatures as patrons
-* Dark Science
-* Dabbling
-* Common origin theory
-* Undeath
-* Lycanthropy
-* Batkin
-* Homunculi
-* Vampirism
-* Plants
-* False night creatures
-* Transmission
-* Treatment of night creatures
+== [[Playing a Night Creature]] ==
+Coming soon!
