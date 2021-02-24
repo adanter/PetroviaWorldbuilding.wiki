@@ -1,6 +1,59 @@
+''"Listen to them, the children of the night. What music they make!" - Bram Stoker, because why wouldn't we force a ''Dracula'' quote in?''
+
+== Manufactured Monsters ==
+
+Night creatures vary in shape, size, intelligence, power, and disposition. They range the spectrum from small nocturnal creatures that resemble common animals in both mind and form up to dangerously intelligent individuals capable of passing for human if they chose... and their ranks boast many more outlandish members, as well. However, almost all night creatures share a general set of traits:
+
+* An affinity for night or darkness,
+* Some sort of predatory or parasitic component to their behavior or lifecycle, and, most importantly,
+* A common origin steeped with their own brand of biological Dark Science.
+
+== Interactions between Night Creatures and Humanoids ==
+
+In short, when night creatures and common Petrovians interact, there's usually some kind of violence involved. While there are exceptions, it's generally best practice for night creatures seeking to move among humans to do so in secret, revealing themselves only to a friendly few. Likewise, most humans would be advised to find a guardian or some other kind of protection before venturing too deep into night creature territory.
+
+Some types of interactions between night creatures and Petrovians are described below.
+
+=== Contact between Leaders ===
+None. The Lords of the Night apparently have no interest in stooping to the level of human politics, and instead deal with humans on an individual basis... normally when they're looking for test subjects. In turn, Petrovian doctrine categorizes night creature bio-artifice as one of the worst forms of Dark Science and has a low-tolerance policy for both the craft and its living products.
+
+=== Mutual Hunting ===
+Most night creatures are predatory, and the most common night creatures seen in Petrovia are dangers to either livestock, citizens, or both. Some strains of night creatures even require humanoids as prey or hosts in order to survive and reproduce.
+
+When unknown or dangerous night creatures are found in Petrovian lands, the local government usually acts quickly to contain the potential threat.
+
+=== Emulation ===
+Despite the hostility between worlds, some members from both sides are drawn to the ways and technologies of the other.
+
+Within Petrovia, secret societies of researchers called "dabblers" risk their lives and freedom to investigate the secrets of the night in the hope of reverse-engineering their technology. In other cases, curious night creatures or night creatures with humanoid traits or memories disguise themselves the best they can and cautiously explore human society, searching for belonging, fresh prey, or both.
+
+=== Pacts and Worship ===
+Night Lords, though reluctant to interact with humans as a whole, occasionally make excellent patrons or minor "deities" for Petrovians so inclined.
+
+On the fringes of Petrovia, so-called [[Religions and World Views|"sylvan religions"]] have sprouted up from folklore inspired by the local night creatures, in some cases spawning secret cults.
+
+Other humans might seek out night creatures for more business-like arrangements, offering themselves as agents or test subjects in exchange for knowledge or other gifts.
+
+=== Captured Night Creatures ===
+Finally, night creatures captured by Petrovian authorities face destruction... unless a trusted member of society steps up to take custody. Unfortunately for the night creature in question, this essentially gives them the status of property and ensures that they'll be under close supervision, if not lock and key, for the foreseeable future.
+
+== Types of Night Creatures ==
+=== By Intelligence ===
+
+=== By "Creature Type" ===
+
+=== By Method of Reproduction ===
+
+
+
+== The Night and the Day ==
+
+
+
+
+== Keywords ==
 * [[Character Creation|Playing a night creature]]
 * [[Lords of the Night]]
-<!--Lords? Lords and Ladies? Peers? Peerage? Barons? Elders? Shapers? Callers? I like the connotations of lineage that comes with words related to nobility, but "lord" and "lady" don't really fit because gendering these creatures is sometimes dubious. Guess I could call them "Lords of the Night" collectively. "Princes" is a little too high-level and gendered. "Peers" and "Peerage" are gender-neutral but they're not familiar words for Americans and "Peer of the Night" sounds a little too technical and nerdy to have a nice punch. I want a phrase that can roll off the tongues of the common folk of Petrovia and leave the right taste of awe and gravity behind it. -->
 * Night creatures as patrons
 * Dark Science
 * Dabbling
