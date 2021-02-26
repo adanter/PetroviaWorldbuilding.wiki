@@ -4,6 +4,11 @@ Overview: Mech knights are Petrovian melee spellcasters who use their spell powe
 
 Each chapter is unique, and inter-chapter rivalries are common.
 
+== Power Armor ==
+Basic component is the "mech" itself (technically an exoskeleton and not a true mech, but "mech knight" caught on as the popular term anyway). All mech knight exoskeletons are powered by a thaumatic battery that the operator can charge by expending a spell slot. The battery drives a hydraulic or pneumatic system that in turn powers the suit's movements.
+
+The primary advantage of an exoskeleton is to support the weight of bullet-resistant armor plating that would practically immobilize an unaided soldier. Frequently combined with leg extensions for faster movement, this allows mech knights to cross a battlefield to storm enemy trenches or attack the legs of enemy mechs. Conveniently, it also allows squishy humans to go toe-to-toe with powerful night creatures such as werewolves and batkin brutes.
+
 == Chapters ==
 
 === I Division - Capital Chapter ===
